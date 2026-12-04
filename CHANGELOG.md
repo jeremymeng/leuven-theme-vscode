@@ -1,5 +1,9 @@
 # Change Log
 
+## 0.0.7
+
+- Add activity bar colors
+
 ## 0.0.6
 
 - Colorize HTML doctype declaration with Leuven shadow gray (`#7F7F7F`).
